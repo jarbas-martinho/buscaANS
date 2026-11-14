@@ -1227,6 +1227,25 @@
     ]
    },
    "link": "https://componentes-portal.ans.gov.br/link/legislacao/35682"
+  },
+  "36488": {
+   "guid": "103301316457914620",
+   "titulo": "Resolução Normativa - RN ANS nº 683, de 13 novembro 2026",
+   "ementa": "Altera a Resolução Normativa - RN nº 465, de 24 de fevereiro de 2021, que dispõe sobre o Rol de Procedimentos e Eventos em Saúde no âmbito da Saúde Suplementar, para regulamentar a cobertura obrigatória do procedimento Painel de sequenciamento de nova geração (NGS) para câncer de pulmão; e do medicamento antineoplásico oral Cloridrato de tepotinibe, para o tratamento, em primeira linha, de pacientes adultos com câncer de pulmão de não pequenas células (CPNPC) avançado com mutações tipo skipping (em salto) no éxon 14 do gene MET (METex14), em cumprimento ao disposto nos parágrafos 4º, 7º e 8º do art. 10, da Lei nº 9.656/1998.",
+   "dou": "2026-11-16",
+   "status": "Não vigente",
+   "visto_em": "2026-11-13T22:27:49-03:00",
+   "excluido": false,
+   "pre_existente": false,
+   "identidade": "[\"ato-v1\",\"resolucao normativa rn ans\",\"683\",\"2026-11-13\",\"2026-11-16\"]",
+   "rss_guid": "urn:buscaans:ato:a3a4c44916bba48ec85a191cb0dd3ef50500701b1f4c4ea9a784fa706c67fee1",
+   "original": "36488",
+   "identificadores": {
+    "36488": [
+     "103301316457914620"
+    ]
+   },
+   "link": "https://componentes-portal.ans.gov.br/link/legislacao/36488"
   }
  }
 }
