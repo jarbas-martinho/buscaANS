@@ -1246,6 +1246,120 @@
     ]
    },
    "link": "https://componentes-portal.ans.gov.br/link/legislacao/36488"
+  },
+  "39126": {
+   "guid": "103301316458263691",
+   "titulo": "Resoluções Administrativas - RA ANS nº 90, de 24 novembro 2026",
+   "ementa": "Dispõe sobre os critérios e procedimentos a serem observados para avaliação de desempenho de servidores ocupantes de cargo público efetivo durante o estágio probatório no âmbito da Agência Nacional de Saúde Suplementar – ANS e estabelece a composição e a forma de funcionamento da Comissão de Avaliação Especial de Desempenho — CAEDE.",
+   "dou": "2026-11-25",
+   "status": "Vigente",
+   "visto_em": "2026-11-26T18:38:02-03:00",
+   "excluido": true,
+   "pre_existente": false,
+   "identidade": "[\"ato-v1\",\"resolucoes administrativas ra ans\",\"90\",\"2026-11-24\",\"2026-11-25\"]",
+   "rss_guid": "urn:buscaans:ato:383a46a0e4afdc41c93b0f7c696df9fddd98eac29b79920c82994358c7d82ecc",
+   "original": "39126",
+   "identificadores": {
+    "39126": [
+     "103301316458263691"
+    ]
+   },
+   "link": "https://componentes-portal.ans.gov.br/link/legislacao/39126"
+  },
+  "39127": {
+   "guid": "103301316458263827",
+   "titulo": "Resolução Normativa - RN ANS nº 684, de 24 novembro 2026",
+   "ementa": "Altera o Anexo I da Resolução Normativa - RN nº 465, de 24 de fevereiro de 2021, para atualizar a descrição do procedimento \"CIRURGIA ANTIGLAUCOMATOSA VIA ANGULAR COM IMPLANTE DE STENT DE DRENAGEM POR TÉCNICA MINIMAMENTE INVASIVA (COM DIRETRIZ DE UTILIZAÇÃO)\" e altera o Anexo II da Resolução Normativa - RN nº 465, de 24 de fevereiro de 2021, para atualizar as Diretrizes de Utilização - DUT nº 65 e nº 149, em cumprimento ao disposto no art. 33 da RN nº 555/2022, ao art. 19T da Lei º 8.080/1990, alterada pela Lei nº 14.313/2022, e aos parágrafos 4º e 10 do art. 10 da Lei nº 9.656/1998.",
+   "dou": "2026-11-25",
+   "status": "Não vigente",
+   "visto_em": "2026-11-26T18:38:02-03:00",
+   "excluido": false,
+   "pre_existente": false,
+   "identidade": "[\"ato-v1\",\"resolucao normativa rn ans\",\"684\",\"2026-11-24\",\"2026-11-25\"]",
+   "rss_guid": "urn:buscaans:ato:752b41ac86190d1c0ebbb543bcbb8476a09b7bccc1484c22f749d13936080778",
+   "original": "39127",
+   "identificadores": {
+    "39127": [
+     "103301316458263827"
+    ]
+   },
+   "link": "https://componentes-portal.ans.gov.br/link/legislacao/39127"
+  },
+  "39147": {
+   "guid": "103301316458266456",
+   "titulo": "Resolução Regimental  - RR ANS nº 40, de 24 novembro 2026",
+   "ementa": "Altera o texto principal, o Anexo I, Anexo I-d, Anexo I-e Anexo I-f, e Anexo I-h, todos da Resolução Regimental nº 21, de 26 de janeiro de 2022, que dispõe sobre o Regimento Interno da Agência Nacional de Saúde Suplementar – ANS, na parte referente aos cargos da Presidência – PRESI; Diretoria de Gestão – DIGES; Diretoria de Fiscalização – DIFIS; e Diretoria de Desenvolvimento Setorial – DIDES.",
+   "dou": "2026-11-25",
+   "status": "Não vigente",
+   "visto_em": "2026-11-26T18:38:02-03:00",
+   "excluido": true,
+   "pre_existente": false,
+   "identidade": "[\"ato-v1\",\"resolucao regimental rr ans\",\"40\",\"2026-11-24\",\"2026-11-25\"]",
+   "rss_guid": "urn:buscaans:ato:f951c8114d913ec0268a18c4553671188674743652965b635e8321e17449f338",
+   "original": "39147",
+   "identificadores": {
+    "39147": [
+     "103301316458266456"
+    ]
+   },
+   "link": "https://componentes-portal.ans.gov.br/link/legislacao/39147"
+  },
+  "40104": {
+   "guid": "103301316458388880",
+   "titulo": "Resolução Operacional - RO ANS nº 3.190, de 24 novembro 2026",
+   "ementa": "Dispõe sobre o encerramento do regime de direção fiscal da operadora UNIMED FRUTAL COOPERATIVA DE TRABALHO MÉDICO LTDA.",
+   "dou": "2026-11-25",
+   "status": "Vigente",
+   "visto_em": "2026-11-26T18:38:02-03:00",
+   "excluido": true,
+   "pre_existente": false,
+   "identidade": "[\"titulo-v1\",\"resolucao operacional ro ans no 3 190 de 24 novembro 2026\",\"2026-11-25\"]",
+   "rss_guid": "urn:buscaans:ato:6202b4dd7c5cd47af04860f78842c5d1e42d43be23711b92bb66d6c8f2583ea3",
+   "original": "40104",
+   "identificadores": {
+    "40104": [
+     "103301316458388880"
+    ]
+   },
+   "link": "https://componentes-portal.ans.gov.br/link/legislacao/40104"
+  },
+  "40105": {
+   "guid": "103301316458389044",
+   "titulo": "Resolução Operacional - RO ANS nº 3191, de 24 novembro 2026",
+   "ementa": "Dispõe sobre a instauração do regime de direção fiscal na IBBCA 2008 GESTÃO EM SAÚDE LTDA.",
+   "dou": "2026-11-25",
+   "status": "Vigente",
+   "visto_em": "2026-11-26T18:38:02-03:00",
+   "excluido": true,
+   "pre_existente": false,
+   "identidade": "[\"ato-v1\",\"resolucao operacional ro ans\",\"3191\",\"2026-11-24\",\"2026-11-25\"]",
+   "rss_guid": "urn:buscaans:ato:8adc96c1f273c2781a7414d2d39239c2b91aafe0d34c6ddafe7b5ca1df3a3c07",
+   "original": "40105",
+   "identificadores": {
+    "40105": [
+     "103301316458389044"
+    ]
+   },
+   "link": "https://componentes-portal.ans.gov.br/link/legislacao/40105"
+  },
+  "40106": {
+   "guid": "103301316458389168",
+   "titulo": "Resolução Operacional - RO ANS nº 3192, de 24 novembro 2026",
+   "ementa": "Dispõe sobre a instauração do regime de direção fiscal na operadora SANTO ANDRÉ PLANOS DE ASSISTÊNCIA MÉDICA LTDA.",
+   "dou": "2026-11-25",
+   "status": "Vigente",
+   "visto_em": "2026-11-26T18:38:02-03:00",
+   "excluido": true,
+   "pre_existente": false,
+   "identidade": "[\"ato-v1\",\"resolucao operacional ro ans\",\"3192\",\"2026-11-24\",\"2026-11-25\"]",
+   "rss_guid": "urn:buscaans:ato:6d97c3221148109dea4413f0b4ff70311b92075c72911e8ee88fbea631da38e4",
+   "original": "40106",
+   "identificadores": {
+    "40106": [
+     "103301316458389168"
+    ]
+   },
+   "link": "https://componentes-portal.ans.gov.br/link/legislacao/40106"
   }
  }
 }
