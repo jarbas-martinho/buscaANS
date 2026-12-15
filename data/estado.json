@@ -1363,6 +1363,120 @@
     ]
    },
    "link": "https://componentes-portal.ans.gov.br/link/legislacao/40106"
+  },
+  "45791": {
+   "guid": "103301316459130986",
+   "titulo": "Resolução Operacional - RO ANS nº 3193, de 14 dezembro 2026",
+   "ementa": "Dispõe sobre a concessão da portabilidade especial de carências aos beneficiários da operadora Sociedade Benecap de Assistência à Saúde, Registro ANS nº 41.589-8.",
+   "dou": "2026-12-15",
+   "status": "Vigente",
+   "visto_em": "2026-12-15T09:33:08-03:00",
+   "excluido": true,
+   "pre_existente": false,
+   "identidade": "[\"ato-v1\",\"resolucao operacional ro ans\",\"3193\",\"2026-12-14\",\"2026-12-15\"]",
+   "rss_guid": "urn:buscaans:ato:a8c7f583b3410c53eb0774c5d6dc205e825067beb58e8e122e11130f4919032d",
+   "original": "45791",
+   "identificadores": {
+    "45791": [
+     "103301316459130986"
+    ]
+   },
+   "link": "https://componentes-portal.ans.gov.br/link/legislacao/45791"
+  },
+  "45792": {
+   "guid": "103301316459131015",
+   "titulo": "Resolução Operacional - RO ANS nº 3194, de 14 dezembro 2026",
+   "ementa": "Dispõe sobre a comercialização de planos ou produtos da operadora Infinity Saúde Suplementar Ltda.",
+   "dou": "2026-12-15",
+   "status": "Vigente",
+   "visto_em": "2026-12-15T09:33:08-03:00",
+   "excluido": true,
+   "pre_existente": false,
+   "identidade": "[\"ato-v1\",\"resolucao operacional ro ans\",\"3194\",\"2026-12-14\",\"2026-12-15\"]",
+   "rss_guid": "urn:buscaans:ato:9adef4c17eba66cba45685a3c172731bf5043caa3f3cc559fe14d4be44f94969",
+   "original": "45792",
+   "identificadores": {
+    "45792": [
+     "103301316459131015"
+    ]
+   },
+   "link": "https://componentes-portal.ans.gov.br/link/legislacao/45792"
+  },
+  "45793": {
+   "guid": "103301316459131186",
+   "titulo": "Resolução Operacional - RO ANS nº 3195, de 14 dezembro 2026",
+   "ementa": "Dispõe sobre a instauração do regime de direção fiscal na operadora Gocare Planos de Saúde Ltda.",
+   "dou": "2026-12-15",
+   "status": "Vigente",
+   "visto_em": "2026-12-15T09:33:08-03:00",
+   "excluido": true,
+   "pre_existente": false,
+   "identidade": "[\"ato-v1\",\"resolucao operacional ro ans\",\"3195\",\"2026-12-14\",\"2026-12-15\"]",
+   "rss_guid": "urn:buscaans:ato:dc489e3242f68ce0d7dff26e25b82a104dc38fcf7783b73e1de5000877778440",
+   "original": "45793",
+   "identificadores": {
+    "45793": [
+     "103301316459131186"
+    ]
+   },
+   "link": "https://componentes-portal.ans.gov.br/link/legislacao/45793"
+  },
+  "45794": {
+   "guid": "103301316459131307",
+   "titulo": "Resolução Operacional - RO Diretoria Colegiada nº 3196, de 14 dezembro 2026",
+   "ementa": "Dispõe sobre a determinação da alienação da carteira da Gocare Planos de Saúde Ltda.",
+   "dou": "2026-12-15",
+   "status": "Vigente",
+   "visto_em": "2026-12-15T09:33:08-03:00",
+   "excluido": true,
+   "pre_existente": false,
+   "identidade": "[\"ato-v1\",\"resolucao operacional ro diretoria colegiada\",\"3196\",\"2026-12-14\",\"2026-12-15\"]",
+   "rss_guid": "urn:buscaans:ato:3b3c15fdc8c415be04d27628c13cb3073dbbe06443038ad610c2efe8836fd988",
+   "original": "45794",
+   "identificadores": {
+    "45794": [
+     "103301316459131307"
+    ]
+   },
+   "link": "https://componentes-portal.ans.gov.br/link/legislacao/45794"
+  },
+  "45795": {
+   "guid": "103301316459131498",
+   "titulo": "Resolução Operacional - RO ANS nº 3197, de 14 dezembro 2026",
+   "ementa": "Dispõe sobre a concessão da portabilidade especial de carências aos beneficiários da operadora Associação Assistencial de Saúde Suplementar Cruz Azul Saúde, Registro ANS nº 41.175-2.",
+   "dou": "2026-12-15",
+   "status": "Vigente",
+   "visto_em": "2026-12-15T09:33:08-03:00",
+   "excluido": true,
+   "pre_existente": false,
+   "identidade": "[\"ato-v1\",\"resolucao operacional ro ans\",\"3197\",\"2026-12-14\",\"2026-12-15\"]",
+   "rss_guid": "urn:buscaans:ato:deceeb53ead1a1539544ad8dbf127003c9db8aca7ac8e4076f37e8ef59f42a15",
+   "original": "45795",
+   "identificadores": {
+    "45795": [
+     "103301316459131498"
+    ]
+   },
+   "link": "https://componentes-portal.ans.gov.br/link/legislacao/45795"
+  },
+  "45796": {
+   "guid": "103301316459131613",
+   "titulo": "Resolução Operacional - RO ANS nº 3198, de 14 dezembro 2026",
+   "ementa": "Dispõe sobre a instauração do regime de direção fiscal na operadora Med-Tour Administradora de Benefícios e Empreendimentos Ltda.",
+   "dou": "2026-12-15",
+   "status": "Vigente",
+   "visto_em": "2026-12-15T09:33:08-03:00",
+   "excluido": true,
+   "pre_existente": false,
+   "identidade": "[\"ato-v1\",\"resolucao operacional ro ans\",\"3198\",\"2026-12-14\",\"2026-12-15\"]",
+   "rss_guid": "urn:buscaans:ato:a55531e53268ed5c2298928da71bef6b77bbaeea6cf98e509ed849ce4cfe8cd2",
+   "original": "45796",
+   "identificadores": {
+    "45796": [
+     "103301316459131613"
+    ]
+   },
+   "link": "https://componentes-portal.ans.gov.br/link/legislacao/45796"
   }
  }
 }
