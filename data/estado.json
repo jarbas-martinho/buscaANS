@@ -1477,6 +1477,82 @@
     ]
    },
    "link": "https://componentes-portal.ans.gov.br/link/legislacao/45796"
+  },
+  "45861": {
+   "guid": "103301316459139941",
+   "titulo": "Resolução Normativa - RN ANS nº 685, de 15 dezembro 2026",
+   "ementa": "Altera a Resolução Normativa - RN nº 465, de 24 de fevereiro de 2021, que dispõe sobre o Rol de Procedimentos e Eventos em Saúde no âmbito da Saúde Suplementar, para regulamentar a cobertura obrigatória do medicamento antineoplásico oral Levomalato de Cabozantinibe, para o tratamento de pacientes adultos com tumores neuroendócrinos pancreáticos e extra-pancreáticos bem diferenciados, irressecáveis, localmente avançados ou metastáticos, previamente tratados com duas ou mais terapias, em cumprimento ao disposto nos parágrafos 4º, 7º e 8º do art. 10, da Lei nº 9.656/1998.",
+   "dou": "2026-12-16",
+   "status": "Não vigente",
+   "visto_em": "2026-12-16T13:23:26-03:00",
+   "excluido": false,
+   "pre_existente": false,
+   "identidade": "[\"ato-v1\",\"resolucao normativa rn ans\",\"685\",\"2026-12-15\",\"2026-12-16\"]",
+   "rss_guid": "urn:buscaans:ato:fe4dae35871eda2e800dfe8d7bdf9e384c7aba8642539c885290db571d6b5d43",
+   "original": "45861",
+   "identificadores": {
+    "45861": [
+     "103301316459139941"
+    ]
+   },
+   "link": "https://componentes-portal.ans.gov.br/link/legislacao/45861"
+  },
+  "45862": {
+   "guid": "103301316459140000",
+   "titulo": "Resolução Operacional - RO ANS nº 3199, de 15 dezembro 2026",
+   "ementa": "Dispõe sobre a instauração do regime especial de Direção Técnica na operadora AMPLA PLANOS DE SAUDE LTDA",
+   "dou": "2026-12-16",
+   "status": "Vigente",
+   "visto_em": "2026-12-16T13:23:26-03:00",
+   "excluido": true,
+   "pre_existente": false,
+   "identidade": "[\"ato-v1\",\"resolucao operacional ro ans\",\"3199\",\"2026-12-15\",\"2026-12-16\"]",
+   "rss_guid": "urn:buscaans:ato:60702fd1e26040bea2089967a67636cb2d6151d808f30b74f796a7b729ec6405",
+   "original": "45862",
+   "identificadores": {
+    "45862": [
+     "103301316459140000"
+    ]
+   },
+   "link": "https://componentes-portal.ans.gov.br/link/legislacao/45862"
+  },
+  "45863": {
+   "guid": "103301316459140096",
+   "titulo": "Resolução Operacional - RO ANS nº 3.200, de 15 dezembro 2026",
+   "ementa": "Dispõe sobre a instauração do regime especial de Direção Técnica na operadora BLUE MED SAUDE LTDA",
+   "dou": "2026-12-16",
+   "status": "Vigente",
+   "visto_em": "2026-12-16T13:23:26-03:00",
+   "excluido": true,
+   "pre_existente": false,
+   "identidade": "[\"titulo-v1\",\"resolucao operacional ro ans no 3 200 de 15 dezembro 2026\",\"2026-12-16\"]",
+   "rss_guid": "urn:buscaans:ato:f0075bc8343429b5324c060fdc2f65f1fd1489e92e46cd1e7adb7ec67d301cea",
+   "original": "45863",
+   "identificadores": {
+    "45863": [
+     "103301316459140096"
+    ]
+   },
+   "link": "https://componentes-portal.ans.gov.br/link/legislacao/45863"
+  },
+  "45864": {
+   "guid": "103301316459140349",
+   "titulo": "Resolução Operacional - RO ANS nº 3201, de 15 dezembro 2026",
+   "ementa": "Dispõe sobre a instauração do regime especial de Direção Técnica na operadora DONA SAÚDE CLINICAS LTDA",
+   "dou": "2026-12-16",
+   "status": "Vigente",
+   "visto_em": "2026-12-16T13:23:26-03:00",
+   "excluido": true,
+   "pre_existente": false,
+   "identidade": "[\"ato-v1\",\"resolucao operacional ro ans\",\"3201\",\"2026-12-15\",\"2026-12-16\"]",
+   "rss_guid": "urn:buscaans:ato:0eb33b4d8a4831ba9da21603be043726a886bec022c60e31424cae3686445a26",
+   "original": "45864",
+   "identificadores": {
+    "45864": [
+     "103301316459140349"
+    ]
+   },
+   "link": "https://componentes-portal.ans.gov.br/link/legislacao/45864"
   }
  }
 }
