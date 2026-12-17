@@ -1553,6 +1553,25 @@
     ]
    },
    "link": "https://componentes-portal.ans.gov.br/link/legislacao/45864"
+  },
+  "46330": {
+   "guid": "103301316459199897",
+   "titulo": "Resoluções Administrativas - RA ANS nº 91, de 16 dezembro 2026",
+   "ementa": "Dispõe sobre a constituição do Comitê Técnico Contábil da Agência Nacional de Saúde Suplementar.",
+   "dou": "2026-12-17",
+   "status": "Vigente",
+   "visto_em": "2026-12-17T18:21:35-03:00",
+   "excluido": true,
+   "pre_existente": false,
+   "identidade": "[\"ato-v1\",\"resolucoes administrativas ra ans\",\"91\",\"2026-12-16\",\"2026-12-17\"]",
+   "rss_guid": "urn:buscaans:ato:995ba006ae4cea582eb06d9105fdfc7a92097c8a69d5dd2eb20b52ef3bca0047",
+   "original": "46330",
+   "identificadores": {
+    "46330": [
+     "103301316459199897"
+    ]
+   },
+   "link": "https://componentes-portal.ans.gov.br/link/legislacao/46330"
   }
  }
 }
