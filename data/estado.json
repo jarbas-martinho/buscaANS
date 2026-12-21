@@ -1572,6 +1572,25 @@
     ]
    },
    "link": "https://componentes-portal.ans.gov.br/link/legislacao/46330"
+  },
+  "46509": {
+   "guid": "103301316459261603",
+   "titulo": "Resolução Regimental  - RR ANS nº 41, de 16 dezembro 2026",
+   "ementa": "Altera o Anexo I, substitui o Anexo I-b da Resolução Regimental nº 21, de 26 de janeiro de 2022, que dispõe sobre o Regimento Interno da Agência Nacional de Saúde Suplementar - ANS, na parte referente à estrutura e cargos da Diretoria de Normas e Habilitação dos Produtos – DIPRO.",
+   "dou": "2026-12-21",
+   "status": "Vigente",
+   "visto_em": "2026-12-21T13:21:17-03:00",
+   "excluido": true,
+   "pre_existente": false,
+   "identidade": "[\"ato-v1\",\"resolucao regimental rr ans\",\"41\",\"2026-12-16\",\"2026-12-21\"]",
+   "rss_guid": "urn:buscaans:ato:e924c8762921bf1233cbdb6ac6b6f690b31b536bc4a8c43e40b07abebf3741fa",
+   "original": "46509",
+   "identificadores": {
+    "46509": [
+     "103301316459261603"
+    ]
+   },
+   "link": "https://componentes-portal.ans.gov.br/link/legislacao/46509"
   }
  }
 }
