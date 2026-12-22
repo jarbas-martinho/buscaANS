@@ -1591,6 +1591,25 @@
     ]
    },
    "link": "https://componentes-portal.ans.gov.br/link/legislacao/46509"
+  },
+  "47052": {
+   "guid": "103301316459435732",
+   "titulo": "Resolução Operacional - RO ANS nº 3202, de 17 dezembro 2026",
+   "ementa": "Dispõe sobre a instauração do regime especial de Direção Técnica na operadora GOCARE PLANOS DE SAUDE LTDA.",
+   "dou": "2026-12-22",
+   "status": "Vigente",
+   "visto_em": "2026-12-22T18:21:00-03:00",
+   "excluido": true,
+   "pre_existente": false,
+   "identidade": "[\"ato-v1\",\"resolucao operacional ro ans\",\"3202\",\"2026-12-17\",\"2026-12-22\"]",
+   "rss_guid": "urn:buscaans:ato:a7761c44172cb874cbc81a24fe1bbf78e78bb53a595e046bc66a734e292dbd15",
+   "original": "47052",
+   "identificadores": {
+    "47052": [
+     "103301316459435732"
+    ]
+   },
+   "link": "https://componentes-portal.ans.gov.br/link/legislacao/47052"
   }
  }
 }
